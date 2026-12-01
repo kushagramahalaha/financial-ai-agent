@@ -19,7 +19,7 @@ FinChain is built on a modern, powerful AI stack:
 
 - **AI Orchestration:** [LangChain](https://python.langchain.com/) & [LangGraph](https://langchain-ai.github.io/langgraph/)
 - **LLM Engine:** Gemini 2.5 Flash (`langchain-google-genai`)
-- **Vector Database:** ChromaDB
+- **Vector Database:** FAISS
 - **API Server:** FastAPI
 - **Language:** Python
 
